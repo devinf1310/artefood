@@ -107,9 +107,17 @@ window.SITE = {
   viennoiseries: [{n:"Croissant · Pain au chocolat",p:"1€"},{n:"Pain aux raisins",p:"1,30€"},{n:"Chausson aux pommes",p:"1,50€"},{n:"Beignet · Donuts",p:"1,80€"}],
   plats: [{n:"Couscous poulet",p:"9€"},{n:"Couscous bœuf",p:"11€"},{n:"Pâtes poulet",p:"8€"},{n:"Pâtes sauce tomate, viande hachée",p:"8€"}],
   gateaux: [{n:"Gâteaux pâtisserie",p:"3€"},{n:"Tiramisu",p:"3€"},{n:"Tarte au Daim",p:"3€"},{n:"Grand makroud",p:"2€"},{n:"Petit makroud",p:"0,70€"},{n:"Mini-gâteaux",s:"la pièce",p:""}],
-  boissons: [{n:"Mugo Mugo · Pago",p:"1,80€"},{n:"Cannette",p:"1,20€"},{n:"Capri-Sun",p:"0,50€"},{n:"Eau",p:"0,50€"},{n:"Eau grande",p:"1€"},
-    {n:"Bouteille 50 cl · S. Pellegrino",p:"1,50€"},{n:"Powerade",p:"2€"},{n:"Red Bull",p:"2,50€"},{n:"Coca cherry · zéro · Oasis",p:"2,50€"},
-    {n:"Bouteille 1,5 L",p:"2€"},{n:"Slim · Selecto 2 L",p:"2,50€"},{n:"Jus de fruit",p:"3€"}],
+  boissons: [
+    {n:"Mugo Mugo · Pago",p:"2,50€"},
+    {n:"Cannette",p:"1,50€"},
+    {n:"Capri-Sun",p:"1€"},
+    {n:"Eau",p:"1€"},
+    {n:"Bouteille 50 cl · S. Pellegrino",p:"2€"},
+    {n:"Powerade",p:"2,50€"},
+    {n:"Red Bull",p:"2,50€"},
+    {n:"Coca · Coca cherry · Coca zéro · Fanta · Lipton",s:"bouteille 1,5 L",p:"2,50€"},
+    {n:"Oasis",s:"bouteille 2 L",p:"3,50€"},
+    {n:"Jus de fruit",p:"3€"}],
 
   /* ---- La maison ---- */
   maison: [ { src:I("g-croissants") }, { src:I("g-fricasses") }, { src:I("facade") } ],
