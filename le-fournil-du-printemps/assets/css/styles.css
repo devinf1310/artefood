@@ -380,3 +380,6 @@ a{color:inherit;text-decoration:none}
   .hero-copy .eyebrow{font-size:10px;letter-spacing:.22em}
   .hero-sticker{display:none}
 }
+.menu-cols .m-cat{column-span:none;break-after:avoid;font-family:var(--f-display,inherit);font-size:20px;margin:26px 0 6px;color:var(--or,#c9a45c);letter-spacing:.04em}
+.menu-cols .m-cat:first-child{margin-top:0}
+.m-row .n small{display:block;font-size:13px;opacity:.7;letter-spacing:0}

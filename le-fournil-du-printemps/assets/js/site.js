@@ -215,6 +215,10 @@
   /* ---------- LISTES DE PRIX ---------- */
   function initMenu(mount){
     const items=S[mount.dataset.menu]||[];
+    const row=i=>`<div class="m-row"><span class="n">${i.n}${i.s?`<small>${i.s}</small>`:''}${i.d?`<small>${i.d}</small>`:''}</span><span class="d"></span>${i.p?`<span class="p">${i.p}</span>`:'<span class="p tbd">en boutique</span>'}</div>`;
+    if(items.length&&items[0].cat){const cats=[...new Set(items.map(i=>i.cat))];mount.innerHTML=cats.map(c=>`<h3 class="m-cat">${c}</h3>`+items.filter(i=>i.cat===c).map(row).join('')).join('');return;}
+    mount.innerHTML=items.map(row).join('');
+    return;
     mount.innerHTML=items.map(i=>`<div class="m-row"><span class="n">${i.n}${i.s?`<small>${i.s}</small>`:''}</span><span class="d"></span>${i.p?`<span class="p">${i.p}</span>`:'<span class="p tbd">en boutique</span>'}</div>`).join('');
   }
   function fillExtras(){
