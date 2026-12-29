@@ -215,7 +215,7 @@
   /* ---------- LISTES DE PRIX ---------- */
   function initMenu(mount){
     const items=S[mount.dataset.menu]||[];
-    mount.innerHTML=items.map(i=>`<div class="m-row"><span class="n">${i.n||i.t}${i.s?`<small>${i.s}</small>`:''}</span><span class="d"></span>${i.p?`<span class="p">${i.p}</span>`:'<span class="p tbd">en boutique</span>'}</div>`).join('');
+    mount.innerHTML=items.map(i=>`<div class="m-row${i.img?' has-img':''}">${i.img?`<img class="m-img" loading="lazy" src="${i.img}" alt="Pizza ${i.n}">`:''}<span class="n">${i.n||i.t}${i.s?`<small>${i.s}</small>`:''}</span><span class="d"></span>${i.p?`<span class="p">${i.p}</span>`:'<span class="p tbd">en boutique</span>'}</div>`).join('');
   }
   function fillExtras(){
     $$('[data-promos]').forEach(e=>e.innerHTML=(S.promos||[]).map(p=>`<span>${p.t}<b>${p.p}</b></span>`).join(''));
