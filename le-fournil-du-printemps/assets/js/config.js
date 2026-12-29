@@ -6,35 +6,40 @@
 const I = f => "media/images/" + f + ".webp";
 const P = f => "media/pizzas/" + f + ".webp";
 
-/* Pizzas — img = visuel détouré (visuels d'illustration) */
+/* Pizzas — img = visuel détouré (visuels d'illustration)
+   c = catégorie : spec (spécialités) · tomate · creme · s = ingrédients */
 const PIZZAS = [
-  { n:"Fromage", p:"6€", img:P("fromage") },
-  { n:"Fromage crémière", p:"7€" },
-  { n:"Anchois", p:"6€" },
-  { n:"Poivrons", p:"7€" },
-  { n:"Napolitaine", p:"8€" },
-  { n:"Champignons", p:"8,50€" },
-  { n:"Margarita", s:"Mozzarella", p:"8,50€", img:P("margarita") },
-  { n:"Fromage de chèvre", p:"8,50€" },
-  { n:"Thon", p:"9€", img:P("thon") },
-  { n:"Jambon", p:"9€" },
-  { n:"Kebab", p:"9€" },
-  { n:"Orientale", s:"Arménienne merguez", p:"9€", img:P("orientale") },
-  { n:"Poulet", p:"9€" },
-  { n:"Végétarienne", p:"9€" },
-  { n:"3 fromages", p:"9,50€", img:P("3fromages") },
-  { n:"Poulet curry", p:"9,50€", img:P("curry") },
-  { n:"Jambon champignons", p:"10€" },
-  { n:"4 fromages", p:"10€", img:P("4fromages") },
-  { n:"Mexicaine", p:"10€", img:P("mexicaine") },
-  { n:"Royale", p:"10€" },
-  { n:"Savoyarde", p:"10,50€", img:P("poulet-pdt") },
-  { n:"Lardons", p:"10,50€" },
-  { n:"Raclette", p:"10,50€" },
-  { n:"Tartiflette", p:"10,50€", img:P("savoyarde") },
-  { n:"Saumon / Norvégienne", p:"11€", img:P("norvegienne") },
-  { n:"Chèvre miel", p:"11€", img:P("chevre-miel") },
-  { n:"Burrata", p:"11,50€" },
+  /* Nos spécialités */
+  { c:"spec", n:"Savoyarde", s:"Crème fraîche, fromage, pommes de terre, lardons, oignons, reblochon", p:"10,50€", img:P("poulet-pdt") },
+  { c:"spec", n:"Tartiflette", s:"Crème fraîche, reblochon, pommes de terre, lardons, oignons", p:"10,50€", img:P("savoyarde") },
+  { c:"spec", n:"Raclette", s:"Crème fraîche, fromage à raclette, pommes de terre, lardons", p:"10,50€" },
+  /* Pizzas sauce tomate */
+  { c:"tomate", n:"Fromage", s:"Sauce tomate, fromage", p:"6€", img:P("fromage") },
+  { c:"tomate", n:"Anchois", s:"Sauce tomate, fromage, anchois, olives", p:"6€" },
+  { c:"tomate", n:"Poivrons", s:"Sauce tomate, fromage, poivrons", p:"7€" },
+  { c:"tomate", n:"Napolitaine", s:"Sauce tomate, fromage, anchois, câpres, olives", p:"8€" },
+  { c:"tomate", n:"Champignons", s:"Sauce tomate, fromage, champignons", p:"8,50€" },
+  { c:"tomate", n:"Margarita", s:"Sauce tomate, mozzarella, basilic", p:"8,50€", img:P("margarita") },
+  { c:"tomate", n:"Fromage de chèvre", s:"Sauce tomate, fromage, fromage de chèvre", p:"8,50€" },
+  { c:"tomate", n:"Thon", s:"Sauce tomate, fromage, thon, olives", p:"9€", img:P("thon") },
+  { c:"tomate", n:"Jambon", s:"Sauce tomate, fromage, jambon", p:"9€" },
+  { c:"tomate", n:"Poulet", s:"Sauce tomate, fromage, poulet", p:"9€" },
+  { c:"tomate", n:"Végétarienne", s:"Sauce tomate, fromage, poivrons, champignons, oignons, olives", p:"9€" },
+  { c:"tomate", n:"Kebab", s:"Sauce tomate, fromage, viande de kebab, oignons", p:"9€" },
+  { c:"tomate", n:"Orientale", s:"Sauce tomate, fromage, merguez", p:"9€", img:P("orientale") },
+  { c:"tomate", n:"3 fromages", s:"Sauce tomate, mozzarella, chèvre, emmental", p:"9,50€", img:P("3fromages") },
+  { c:"tomate", n:"Jambon champignons", s:"Sauce tomate, fromage, jambon, champignons", p:"10€" },
+  { c:"tomate", n:"Arménienne", s:"Sauce tomate, fromage, viande hachée, poivrons", p:"10€" },
+  { c:"tomate", n:"Royale sauce tomate", s:"Sauce tomate, fromage, jambon, champignons, olives", p:"10€" },
+  { c:"tomate", n:"Mexicaine", s:"Sauce tomate, fromage, viande hachée, poivrons, oignons, piment", p:"10€", img:P("mexicaine") },
+  { c:"tomate", n:"Lardons", s:"Sauce tomate, fromage, lardons", p:"10,50€" },
+  /* Pizzas crème fraîche */
+  { c:"creme", n:"Fromage crémière", s:"Crème fraîche, fromage", p:"7€" },
+  { c:"creme", n:"Poulet curry", s:"Crème fraîche, fromage, poulet, curry", p:"9,50€", img:P("curry") },
+  { c:"creme", n:"4 fromages", s:"Crème fraîche, mozzarella, chèvre, emmental, bleu", p:"10€", img:P("4fromages") },
+  { c:"creme", n:"Royale crème fraîche", s:"Crème fraîche, fromage, jambon, champignons, olives", p:"10€" },
+  { c:"creme", n:"Saumon / Norvégienne", s:"Crème fraîche, fromage, saumon fumé, citron", p:"11€", img:P("norvegienne") },
+  { c:"creme", n:"Chèvre miel", s:"Crème fraîche, fromage, fromage de chèvre, miel", p:"11€", img:P("chevre-miel") },
 ];
 const pz = n => PIZZAS.find(x => x.n === n);
 
@@ -97,8 +102,11 @@ window.SITE = {
   boulangerieGalleryPlaceholders: 0,
 
   /* ---- Offres ---- */
-  promos: [ { t:"3 pizzas fromage ou anchois", p:"15€" }, { t:"Part de pizza fromage", p:"1,50€" } ],
+  promos: [ { t:"3 pizzas fromage ou anchois (au choix, mélange possible)", p:"15€" }, { t:"Part de pizza fromage", p:"1,50€" } ],
   pizzas: PIZZAS,
+  pizzasSpec:   PIZZAS.filter(p=>p.c==="spec"),
+  pizzasTomate: PIZZAS.filter(p=>p.c==="tomate"),
+  pizzasCreme:  PIZZAS.filter(p=>p.c==="creme"),
 
   sandwichsList: ["Thon","Poulet","Kebab","Suédois","Fromage"], sandwichsPrix: "5€",
   matin: [ { n:"Café", p:"1,50€" } ],
