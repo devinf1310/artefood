@@ -14,8 +14,8 @@ const PIZZAS = [
   { c:"spec", n:"Tartiflette", s:"Crème fraîche, reblochon, pommes de terre, lardons, oignons", p:"10,50€", img:P("savoyarde") },
   { c:"spec", n:"Raclette", s:"Crème fraîche, fromage à raclette, pommes de terre, lardons", p:"10,50€" },
   /* Pizzas sauce tomate */
-  { c:"tomate", n:"Fromage", s:"Sauce tomate, fromage", p:"6€", img:P("fromage") },
-  { c:"tomate", n:"Anchois", s:"Sauce tomate, fromage, anchois, olives", p:"6€" },
+  { c:"tomate", n:"Fromage", s:"Sauce tomate, emmental", p:"6€", img:P("fromage") },
+  { c:"tomate", n:"Anchois", s:"Sauce tomate, anchois", p:"6€" },
   { c:"tomate", n:"Poivrons", s:"Sauce tomate, fromage, poivrons", p:"7€" },
   { c:"tomate", n:"Napolitaine", s:"Sauce tomate, fromage, anchois, câpres, olives", p:"8€" },
   { c:"tomate", n:"Champignons", s:"Sauce tomate, fromage, champignons", p:"8,50€" },
